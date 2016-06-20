@@ -8,7 +8,7 @@ Download Vertx from here
 This provides a quick guide to install vert.x here
 
 **Implementation**
-!https://drive.google.com/open?id=0B-oYe8r58aIbZnhMUlFXdGVsamc(implementation)!
+!https://www.dropbox.com/s/xk3rplh6opg23lj/image00.png?dl=0(implementation)!
 
 Figure 1- Basic structure of TCP eventbus Bridge
  
