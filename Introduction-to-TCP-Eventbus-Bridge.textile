@@ -8,7 +8,7 @@ Download Vertx from here
 This provides a quick guide to install vert.x here
 
 **Implementation**
- image00.png 
+!https://drive.google.com/open?id=0B-oYe8r58aIbZnhMUlFXdGVsamc!
 
 Figure 1- Basic structure of TCP eventbus Bridge
  
@@ -24,8 +24,8 @@ A handler is one that receives messages from the bus. A handler can be registere
 **Protocol**
 Frame is a LV JSON message.  
 <Frame length: 4 bytes (big endian encoding) >{JSON Object : utf-8}
- jsonstream.png 
 
+!https://drive.google.com/open?id=0B-oYe8r58aIbelRFcHptRnBpelU!
 Figure 2- Message stream from a client to the TCP eventbus bridge
 
 
@@ -54,7 +54,7 @@ These are the types that send to the clients
 
 <h2>Example</h2> 
 This code can be download from GitHub. here​ 
- Picture 
+ !https://drive.google.com/open?id=0B-oYe8r58aIbcGdPbGpwdEVHbEU!
 
  *BridgeOption  - addInboundPermitted and addOutboundPermitted
 Incoming and outgoing messages can be limited by the address of the messages.
@@ -72,4 +72,4 @@ If the received message has a reply address then handler will reply a frame whic
 Let's run
 download the example from Github.  here
 Then package it using maven and run.  You can find more information about packaging and running of vertx  applications  ​here .
- Picture
+ !https://drive.google.com/open?id=0B-oYe8r58aIbdXZrMjF0NFZva00!
