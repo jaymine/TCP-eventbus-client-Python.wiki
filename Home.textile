@@ -12,16 +12,16 @@ This provides a quick guide to install vert.x here
 
 Figure 1- Basic structure of TCP eventbus Bridge
  
-Addressing
+**Addressing**
 Messages are sent on the event bus to an address. It can be any string.
 
 
-Handlers 
+**Handlers **
 A handler is one that receives messages from the bus. A handler can be registered at an address. Many different handlers from the same or different verticles can be registered at the same address.  A single handler can be registered by the verticle at many different addresses.
 * When messages received, those messages will be immediately handled to the registered handlers. Further details will be discussed later.
 
 
-Protocol
+**Protocol**
 Frame is a LV JSON message.  
 <Frame length: 4 bytes (big endian encoding) >{JSON Object : utf-8}
  jsonstream.png 
@@ -29,7 +29,7 @@ Frame is a LV JSON message.
 Figure 2- Message stream from a client to the TCP eventbus bridge
 
 
-Structure of a frame
+**Structure of a frame**
 <Length: 4 bytes(Big Endian)><{
   type: String,
   address: String,
@@ -41,7 +41,7 @@ Structure of a frame
 
 
 
-Type
+**Type**
 These are the valid types for incoming messages 
 1. “send” -  The message will be routed to just one of the handlers registered at that address. If there is more than one handler registered at the address, one will be chosen using a non-strict round-robin algorithm.
 2. “publish” - The message will be routed to the all registered handlers. 
@@ -52,20 +52,20 @@ These are the types that send to the clients
 2. “err” - error messages
 
 
-Example 
+<h2>Example</h2> 
 This code can be download from GitHub. here​ 
  Picture 
 
- BridgeOption  - addInboundPermitted and addOutboundPermitted
+ *BridgeOption  - addInboundPermitted and addOutboundPermitted
 Incoming and outgoing messages can be limited by the address of the messages.
-listen(port,handler)
+*listen(port,handler)
 This method is used to start the bridge.  More information can be found here.
-MessageConsumer< JsonObject > consumer=eb.consumer(Address,Handler)
+*MessageConsumer< JsonObject > consumer=eb.consumer(Address,Handler)
 here address is a string.
 Whenever a message comes to the address it will be routed to the handler.  This process is called handler registration.
-message.body()
+*message.body()
 This returns the body of the message as a json object.
-message.reply(jsonObject)
+*message.reply(jsonObject)
 If the received message has a reply address then handler will reply a frame which contains 'jsonObject' in the body,  to reply address.
 
 
