@@ -3,7 +3,6 @@
 
 <h2>Make the environment</h2> 
 
-
 You can download the library for python here. Then unzip it. Within that folder there is a folder called “Eventbus”. It’s our python module. There is another folder “simple example” which includes the example that we are going to discuss. 
 
 
@@ -59,6 +58,7 @@ Client class
 
 Main thread 
 
+One of most important thing of the socket which is created by Eventbus is "It takes all data immediately and hand over them to handlers" unless you tell them to wait.
 
 Create Eventbus
 !https://github.com/jaymine/TCP-eventbus-client-Python/blob/master/Documents/images/PythonClient/image02.png!
